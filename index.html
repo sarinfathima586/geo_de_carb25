@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>GeoDecarb | Salem Steel Plant</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<!-- 🔥 FULL ENTRANCE / HERO SECTION -->
+<section class="hero">
+  <div class="overlay"></div>
+  <h1>GeoDecarb</h1>
+  <p>Spatial Intelligence for Net-Zero Steel</p>
+  <button onclick="location.href='#dashboard'">Enter Website</button>
+</section>
+
+
+<!-- 📊 DASHBOARD SECTION -->
+<section id="dashboard">
+  <h2>Emission Insights Dashboard</h2>
+  <p>Upload plant images, monitor emission zones, analyse spatial data.</p>
+
+  <!-- ⬆ Upload Box -->
+  <div class="upload-container">
+    <input id="imageInput" type="file" accept="image/*" />
+  </div>
+
+  <button id="uploadBtn">Upload Image</button>
+
+  <!-- 🖼 Preview -->
+  <div class="preview-box">
+    <h3>Uploaded Image Preview:</h3>
+    <img id="previewImg" src="entrance.jpg" alt="preview" />
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
